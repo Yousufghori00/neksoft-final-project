@@ -1,0 +1,1 @@
+export default function NotFound(){return <main style={{padding:"5rem",maxWidth:800,margin:"auto"}}><h1>Page not found</h1><p>This page may have moved.</p><a href="/">Return to Neksoft</a> · <a href="/portfolio/">Explore our portfolio</a></main>}

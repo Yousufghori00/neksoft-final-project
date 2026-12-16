@@ -1,0 +1,1 @@
+import {load} from '../lib/store.mjs';export const dynamic='force-dynamic';export default async function robots(){const sitemap=process.env.SITE_INDEXABLE==='true'?(await load()).live.settings.baseUrl+'/sitemap.xml':undefined;return {rules:{userAgent:'*',allow:'/',disallow:['/cms/','/api/']},...(sitemap?{sitemap}:{})};}

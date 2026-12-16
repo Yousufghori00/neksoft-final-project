@@ -1,0 +1,83 @@
+/* Overrides are opt-in. data-layout=approved preserves the approved styles. */
+#site[data-theme="custom"]{color:var(--ink);background:var(--paper);min-height:100vh}
+#site[data-theme="custom"] header,#site[data-theme="custom"] footer{background:var(--navy)}
+#site[data-theme="custom"] .vbtn:not(.light):not(.outline),#site[data-theme="custom"] .btn:not(.light):not(.outline){background:var(--blue);color:white}
+#site[data-theme="custom"] .vhero:not([class*="theme-"]):not(:has([class*="theme-"])){background:linear-gradient(120deg,var(--navy),color-mix(in srgb,var(--navy) 45%,var(--blue)))}
+#site[data-theme="custom"] .vsection .vkicker,#site[data-theme="custom"] .section .eyebrow{color:var(--blue)}
+#site[data-font="system"]{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+#site[data-font="modern"]{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+#site[data-font="editorial"] :is(h1,h2,h3,h4){font-family:Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.025em}
+#site[data-radius="square"] :is(.vcard,.vproject,.vfeature,.vfood,.vcta,.service,.project,.article,.btn,.vbtn,.vheroart,.vscreen){border-radius:0}
+#site[data-radius="soft"] :is(.vcard,.vproject,.vfeature,.vfood,.vcta,.service,.project,.article,.btn,.vbtn,.vheroart,.vscreen){border-radius:12px}
+#site[data-radius="round"] :is(.vcard,.vproject,.vfeature,.vfood,.vcta,.service,.project,.article,.vheroart,.vscreen){border-radius:24px}
+#site[data-radius="round"] :is(.btn,.vbtn){border-radius:999px}
+#site[data-motion="off"] *,#site[data-motion="off"] *::before,#site[data-motion="off"] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+#site[data-motion="off"] :is(.v-reveal,.vhead,.vstrip,[data-motion],.vheroart,.vhero h1 span,.vhero h1 em){opacity:1!important;transform:none!important;clip-path:none!important}
+/* Enterprise: wide, generous split hero, larger section rhythm, 3-column capability grid. */
+#site[data-layout="enterprise"] .vheroin{min-height:510px;padding-block:72px;gap:48px;max-width:1450px}
+#site[data-layout="enterprise"] :is(.vsection,.section){padding-block:62px}
+#site[data-layout="enterprise"] .vgrid.cols4{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+#site[data-layout="enterprise"] :is(.vfeature,.vfood,.vcta,.vstrip){margin-block:28px;padding:36px}
+/* Editorial: centred headline, feature art below, readable narrow prose, clean two-column cards. */
+#site[data-layout="editorial"] :is(.vheroin,.herogrid){grid-template-columns:minmax(0,1fr);text-align:center;max-width:1100px;padding-block:64px;min-height:0;gap:30px}
+#site[data-layout="editorial"] :is(.vherotext,.herocopy){margin:auto;max-width:850px}
+#site[data-layout="editorial"] :is(.vhero p,.hero p,.vherotext .vbrand){margin-inline:auto}
+#site[data-layout="editorial"] :is(.vheroart,.heroart){width:min(100%,920px);margin:auto;max-height:none;height:auto}
+#site[data-layout="editorial"] :is(.vhero .actions,.hero .actions,.vhero .vactions){justify-content:center}
+#site[data-layout="editorial"] :is(.vsection,.vstrip,.vfeature,.vcta,.vfood,.vscreen,.wrap.section){max-width:1100px;padding-block:46px}
+#site[data-layout="editorial"] :is(.vgrid.cols4,.vgrid.cols3,.servicegrid){grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+#site[data-layout="editorial"] .vhead{display:block;max-width:800px}
+/* Product showcase: visual first, generous wide screen and horizontal features. */
+#site[data-layout="showcase"] .vheroin{grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr);max-width:1550px;min-height:520px;gap:30px}
+#site[data-layout="showcase"] .vheroart{order:-1;border-radius:18px}
+#site[data-layout="showcase"] .vhero h1{font-size:clamp(30px,3.8vw,62px)}
+#site[data-layout="showcase"] :is(.vscreen,.vfeature,.vfood){width:min(1440px,calc(100% - 48px));margin-block:30px}
+#site[data-layout="showcase"] .vscreen img{max-height:none;object-fit:contain}
+#site[data-layout="showcase"] .vsection{padding-block:40px}
+/* Compact: useful for directory, resource hub and high-density B2B product navigation. */
+#site[data-layout="compact"] .vheroin{min-height:270px;padding-block:28px}
+#site[data-layout="compact"] :is(.vhero h1,.hero h1){font-size:clamp(28px,3.6vw,52px)}
+#site[data-layout="compact"] :is(.vsection,.section){padding-block:20px}
+#site[data-layout="compact"] :is(.vcard,.service,.article){padding:14px;min-height:0}
+#site[data-layout="compact"] :is(.vgrid,.servicegrid){gap:9px}
+/* Per-section layout settings take precedence over the page preset. */
+#site .cms-section-centered{text-align:center;justify-items:center}
+#site .cms-section-centered :is(.vheroin,.herogrid,.vhead,.sectionhead){text-align:center;justify-content:center;align-items:center}
+#site .cms-section-centered :is(p,h1,h2,.vbrand){margin-inline:auto}
+#site .cms-section-centered :is(.actions,.vactions){justify-content:center}
+#site .cms-section-stacked,#site .cms-section-stacked :is(.vheroin,.herogrid){display:grid;grid-template-columns:minmax(0,1fr)!important}
+#site .cms-section-stacked :is(.vgrid,.servicegrid,.cards){grid-template-columns:minmax(0,1fr)!important}
+#site .cms-section-stacked :is(.vheroart,.heroart){max-width:1000px;margin-inline:auto}
+#site .cms-section-reversed :is(.vheroart,.heroart){order:-1}
+#site .cms-section-reversed.vfeature>img,#site .cms-section-reversed.vfood>img{order:-1}
+#site .cms-section-wide{width:100%!important;max-width:none!important;border-radius:0;padding-inline:max(24px,calc((100% - 1450px)/2))}
+#site .cms-section-dark{background:var(--navy)!important;color:#fff!important;padding:32px}
+#site .cms-section-dark :is(h1,h2,h3,h4,p,.vkicker,.eyebrow){color:#fff!important}
+#site .cms-section-dark :is(.vcard,.service,.article,.vproject){background:#ffffff12!important;color:white!important;border-color:#ffffff33!important}
+#site .cms-section-light{background:#f3f7fc!important;color:#122039!important;padding:32px}
+#site .cms-section-light :is(h1,h2,h3,h4,p,.vkicker,.eyebrow){color:#122039!important}
+#site .cms-section-light :is(.vcard,.service,.article,.vproject){background:#fff!important;color:#122039!important;border-color:#dfe6ef!important}
+#site .cms-block{width:min(1200px,calc(100% - 48px));margin:24px auto;padding:42px 0}
+#site .cms-block p{max-width:760px;margin:14px 0}
+#site .cms-block img{border-radius:12px;margin:24px 0;max-height:600px;object-fit:contain}
+#site .cms-block.cms-section-dark,#site .cms-block.cms-section-light{border-radius:16px;padding:30px}
+#site .cms-block .vgrid{margin:24px 0}
+@media(max-width:800px){#site[data-layout]:not([data-layout="approved"]) :is(.vheroin,.herogrid){grid-template-columns:minmax(0,1fr);min-height:0;padding:34px 24px;gap:20px}#site[data-layout]:not([data-layout="approved"]) :is(.vgrid.cols4,.vgrid.cols3,.servicegrid){grid-template-columns:repeat(2,minmax(0,1fr))}#site[data-layout]:not([data-layout="approved"]) :is(.vfeature,.vfood){padding:20px}#site[data-layout="showcase"] .vheroart{order:0}#site[data-layout="editorial"] :is(.vheroart,.heroart){width:100%}}
+@media(max-width:480px){#site[data-layout]:not([data-layout="approved"]) :is(.vgrid.cols4,.vgrid.cols3,.servicegrid){grid-template-columns:minmax(0,1fr)}#site[data-layout]:not([data-layout="approved"]) .vsection{padding-block:24px}}
+/* Keep default breakpoints exactly as approved. */
+/* Landing pages using the older subhero/section structure also inherit the global layout. */
+#site[data-layout="enterprise"] .subhero .wrap{padding-block:68px;max-width:1340px}
+#site[data-layout="enterprise"] .servicegrid{gap:24px}
+#site[data-layout="enterprise"] .sectionhead{margin-bottom:48px}
+#site[data-layout="editorial"] .subhero .wrap{text-align:center;max-width:920px;margin:auto;padding-block:60px}
+#site[data-layout="editorial"] .subhero p{margin-inline:auto}
+#site[data-layout="editorial"] .sectionhead{display:block;max-width:780px}
+#site[data-layout="editorial"] .sectionhead p{max-width:680px;margin-top:14px}
+#site[data-layout="showcase"] .subhero .wrap{max-width:1450px;padding-block:55px}
+#site[data-layout="showcase"] .editorial-photo{width:100%;max-height:640px;object-fit:contain}
+#site[data-layout="showcase"] .wrap.section{width:min(1400px,calc(100% - 48px))}
+#site[data-layout="showcase"] :is(.servicegrid,.cards){gap:22px}
+#site[data-layout="compact"] .subhero .wrap{padding-block:24px}
+#site[data-layout="compact"] .subhero h1{font-size:clamp(28px,3.8vw,54px)}
+#site[data-layout="compact"] .sectionhead{margin-bottom:22px}
+@media(max-width:800px){#site[data-layout]:not([data-layout="approved"]) .subhero .wrap{padding-block:34px}#site[data-layout="showcase"] .wrap.section{width:calc(100% - 32px)}}

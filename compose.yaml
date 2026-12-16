@@ -1,0 +1,15 @@
+services:
+  neksoft:
+    build: .
+    env_file: .env.local
+    environment:
+      CMS_DATA_DIR: /data
+      NODE_ENV: production
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - neksoft_data:/data
+    restart: unless-stopped
+    init: true
+volumes:
+  neksoft_data:

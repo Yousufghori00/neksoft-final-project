@@ -1,0 +1,1 @@
+import {load} from '../lib/store.mjs';export const dynamic='force-dynamic';export default async function sitemap(){const s=await load();return Object.entries(s.live.pages).filter(([,p])=>p.indexable).map(([path])=>({url:s.live.settings.baseUrl+path,...(s.publishedAt?{lastModified:new Date(s.publishedAt)}:{})}));}
