@@ -377,14 +377,22 @@ test('new routes and redirects preserve page metadata',async()=>{
  assert.equal(metadataFor(published.live,'/services/example/').alternates.canonical,'https://neksoft.com/services/example/');
 });
 
-test('publishing blocks unresolved links and missing assets',async()=>{
+test('publishing repairs unresolved internal links and blocks missing assets',async()=>{
  const state=await load();
  const draft=structuredClone(state.draft);
  draft.pages['/'].sections[0].node[2].push(['a',{href:'/missing/'},['Broken']]);
  const saved=await saveDraft(draft,state.revision);
- await assert.rejects(publish(saved.revision),/Unresolved internal link/);
- const restored=await restore('approved',saved.revision);
- assert.equal(await validatePublication(restored.draft),true);
+ const published=await publish(saved.revision);
+ const links=[];
+ const walk=node=>{if(typeof node==='string')return;if(node[0]==='a'&&node[1].href)links.push(node[1].href);for(const child of node[2])walk(child);};
+ for(const section of published.live.pages['/'].sections)walk(section.node);
+ assert.equal(links.includes('/missing/'),false);
+
+ const broken=structuredClone((await load()).draft);
+ broken.pages['/'].sections[0].node[2].push(['img',{src:'/media/11111111-1111-1111-1111-111111111111.png',alt:'Missing'},[]]);
+ const savedBroken=await saveDraft(broken,(await load()).revision);
+ await assert.rejects(publish(savedBroken.revision),/Missing image/);
+ await restore('approved',savedBroken.revision);
 });
 
 test('publication accepts a video source from the media library',async()=>{

@@ -48,3 +48,6 @@ body{background:var(--paper)}.vsection{padding-block:32px}.vgrid{gap:14px}.vcard
 @view-transition { navigation: auto; }
 ::view-transition-old(root){animation: route-out 180ms ease both}::view-transition-new(root){animation: route-in 420ms cubic-bezier(.22,1,.36,1) both}@keyframes route-out{to{opacity:0}}@keyframes route-in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none!important}}
 img{max-width:100%;} [hidden]{display:none!important} nav a[aria-current=page]{color:#70baff;}
+
+.paddingTopBottom20px{padding-top:20px!important;padding-bottom:20px!important}
+.marginBottom20px{margin-bottom:20px!important}
