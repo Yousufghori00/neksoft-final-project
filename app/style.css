@@ -151,3 +151,4 @@ img{max-width:100%;} [hidden]{display:none!important} nav a[aria-current=page]{c
 @media(max-width:620px){.neksoft-blog{padding:16px 12px}.neksoft-blog__grid{grid-template-columns:1fr;gap:13px}.neksoft-blog__content{padding-inline:7px}.neksoft-blog__title{font-size:17px}.neksoft-blog__pagination{gap:4px}.neksoft-blog__page{min-width:30px;min-height:34px;padding-inline:7px}}
 @media(max-width:420px){.neksoft-hero{min-height:230px}.neksoft-hero__image{inset:0;width:100%;object-position:center right}.neksoft-hero::before{background:rgba(5,35,67,.78)}}
 @media(prefers-reduced-motion:reduce){.neksoft-blog__card,.neksoft-blog__page{transition:none}.neksoft-blog__card:hover{transform:none}}
+.vision-flag{.flag-fabric{display: none;}}
