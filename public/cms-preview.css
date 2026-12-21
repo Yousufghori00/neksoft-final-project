@@ -155,9 +155,6 @@ img{max-width:100%;} [hidden]{display:none!important} nav a[aria-current=page]{c
 .founder-page .vision::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(3,23,46,.38),transparent 68%)}
 .founder-page .vision-copy{padding-block:calc(24 * var(--u))}.founder-page .vision h2{font-size:clamp(22px,2.55vw,37px);line-height:1.13;max-width:55%}
 .founder-page .vision .section-description{max-width:615px;margin-top:17px}
-.founder-page .vision-flag{position:absolute;top:7.5%;left:75.8%;width:calc(104 * var(--u));height:calc(84 * var(--u));z-index:-1}
-.founder-page .flag-pole{position:absolute;inset:0 auto 0 0;width:calc(2 * var(--u));background:linear-gradient(90deg,#293f5a,#d1e4f2);box-shadow:1px 0 3px #06223f}
-.founder-page .flag-fabric{position:absolute;left:calc(2 * var(--u));top:calc(1 * var(--u));width:calc(98 * var(--u));height:calc(54 * var(--u));display:grid;place-items:center;font-weight:700;font-size:calc(19 * var(--u));color:#fff;transform:skewY(3deg);background:linear-gradient(100deg,#0a3e92,#1765bd 47%,#063783);clip-path:polygon(0 0,28% 10%,70% 0,100% 3%,97% 39%,100% 92%,69% 90%,29% 100%,0 89%)}
 .founder-page .light-section{color:var(--f-ink);background:linear-gradient(127deg,#f1f7fb 0%,#eef4fc 57%,#e7f2fd 100%)}.founder-page .light-section .section-label{color:#1266b8}
 .founder-page .journey{padding:calc(27 * var(--u)) 0 calc(31 * var(--u))}.founder-page .journey h2{font-size:clamp(22px,2.55vw,37px)}
 .founder-page .journey-grid{margin:calc(19 * var(--u)) 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr) calc(29 * var(--u))) minmax(0,1fr);align-items:center}
@@ -191,7 +188,7 @@ img{max-width:100%;} [hidden]{display:none!important} nav a[aria-current=page]{c
  .founder-page .hero-copy h1{font-size:clamp(32px,7vw,48px)}.founder-page .hero-subtitle{font-size:clamp(20px,4.8vw,28px)}.founder-page .hero-description{max-width:580px}
  .founder-page h2,.founder-page .journey h2,.founder-page .vision h2{font-size:clamp(22px,5vw,32px)}
  .founder-page .vision{min-height:320px;align-items:flex-start;background-position:68% center}.founder-page .vision::before{background:linear-gradient(90deg,#03172ee6,#03172e84 62%,#03172e10)}
- .founder-page .vision-copy{padding-block:35px}.founder-page .vision h2{font-size:clamp(29px,6vw,40px);max-width:100%}.founder-page .vision .section-description{max-width:80%}.founder-page .vision-flag{display:none}
+ .founder-page .vision-copy{padding-block:35px}.founder-page .vision h2{font-size:clamp(29px,6vw,40px);max-width:100%}.founder-page .vision .section-description{max-width:80%}
  .founder-page .journey-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.founder-page .journey-arrow{display:none}.founder-page .journey-card{min-height:120px}.founder-page .journey-card:last-child{grid-column:1/-1;width:50%;justify-self:center}
  .founder-page .expertise-grid,.founder-page .ventures-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .founder-page .journey,.founder-page .expertise,.founder-page .ventures{padding-block:32px}
@@ -201,3 +198,41 @@ img{max-width:100%;} [hidden]{display:none!important} nav a[aria-current=page]{c
  .founder-page .journey-card:last-child{width:100%;grid-column:auto}.founder-page .journey-card{min-height:112px}
  .founder-page .expertise-card,.founder-page .venture-card{min-height:0;padding:18px}.founder-page .vision .section-description{max-width:100%}
 }
+
+/* NekSoft blog listing */
+.neksoft-hero{position:relative;isolation:isolate;min-height:244px;overflow:hidden;display:flex;align-items:center;background:#052343;color:#fff;font-family:Inter,"Segoe UI",Arial,sans-serif}
+.neksoft-hero,.neksoft-hero *{box-sizing:border-box}
+.neksoft-hero::before{position:absolute;z-index:-1;content:"";inset:0;background:linear-gradient(90deg,#052343 0%,#052343 31%,rgba(5,35,67,.96) 38%,rgba(5,35,67,.62) 48%,rgba(5,35,67,.13) 60%,transparent 72%)}
+.neksoft-hero__image{position:absolute;z-index:-2;inset:0 0 0 37%;width:63%;height:100%;object-fit:cover;object-position:center right}
+.neksoft-hero__inner{position:relative;z-index:1;width:100%;max-width:1440px;margin:0 auto;padding:34px clamp(22px,4.2vw,64px) 38px}
+.neksoft-hero__eyebrow{display:inline-block;padding:6px 12px;border:1px solid #2e9bd3;border-radius:6px;color:#f7fbff;font-size:13px;font-weight:500}
+.neksoft-hero__title{margin:11px 0 8px;color:#fff;font-size:clamp(32px,3.85vw,52px);font-weight:750;line-height:1.13;letter-spacing:-1.25px;max-width:660px}
+.neksoft-hero__title span{color:#4ddff4}
+.neksoft-hero__description{margin:0;max-width:455px;font-size:clamp(14px,1.4vw,17px);line-height:1.46;color:#eef4fb}
+.neksoft-hero__rule{display:block;width:58px;height:3px;margin-top:19px;background:linear-gradient(90deg,#1578f0,#48e2f7);border-radius:2px}
+.neksoft-blog{--nb-blue:#0058d6;--nb-text:#10172b;--nb-muted:#424a58;--nb-border:#c1d4df;--nb-surface:#fff;box-sizing:border-box;max-width:1060px;width:100%;margin:0 auto;padding:22px 16px;color:var(--nb-text);font-family:Inter,"Segoe UI",Arial,sans-serif}
+.neksoft-blog,.neksoft-blog *{box-sizing:border-box}
+.neksoft-blog__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+.neksoft-blog__card{min-width:0;padding:8px;display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--nb-border);border-radius:10px;background:var(--nb-surface);box-shadow:0 1px 3px rgba(18,47,76,.04);transition:border-color .18s,box-shadow .18s,transform .18s}
+.neksoft-blog__card:hover{border-color:#81b5dc;box-shadow:0 5px 18px rgba(18,65,116,.09);transform:translateY(-2px)}
+.neksoft-blog__image{display:block;width:100%;aspect-ratio:3.35/1;object-fit:cover;object-position:center;border-radius:6px;background:#e7eef3}
+.neksoft-blog__content{min-width:0;flex:1;display:flex;flex-direction:column;padding:8px 11px 5px}
+.neksoft-blog__topic{align-self:flex-start;display:inline-block;padding:3px 7px;border-radius:4px;background:#d9eaff;color:#154a82;font-size:11px;font-weight:700;line-height:1.2}
+.neksoft-blog__title{margin:7px 0 4px;color:var(--nb-text);font-size:clamp(16px,1.9vw,18px);font-weight:750;line-height:1.22;letter-spacing:-.32px}
+.neksoft-blog__description{margin:0 0 12px;color:var(--nb-muted);font-size:13px;line-height:1.45}
+.neksoft-blog__meta{display:flex;flex-wrap:wrap;align-items:center;column-gap:10px;row-gap:8px;margin-top:auto;color:#394252;font-size:11px;line-height:1.2}
+.neksoft-blog__detail{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.neksoft-blog__detail+.neksoft-blog__detail{padding-left:10px;border-left:1px solid #cbd1da}
+.neksoft-blog__read{display:inline-flex;align-items:center;gap:5px;margin-left:auto;color:var(--nb-blue);font-size:12px;font-weight:700;text-decoration:none;white-space:nowrap}
+.neksoft-blog__read:hover{text-decoration:underline}
+.neksoft-blog__read:focus-visible,.neksoft-blog__page:focus-visible{outline:3px solid #78c9ff;outline-offset:3px}
+.neksoft-blog__pagination{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:7px;padding-top:20px}
+.neksoft-blog__page{appearance:none;min-width:32px;min-height:32px;padding:7px 9px;border:1px solid transparent;border-radius:5px;background:transparent;color:var(--nb-text);font:600 13px/1.2 Inter,"Segoe UI",Arial,sans-serif;cursor:pointer;transition:background-color .15s,border-color .15s}
+.neksoft-blog__page--direction{padding-inline:13px;border-color:#d6dce4;background:#fff}
+.neksoft-blog__page:hover:not(:disabled):not([aria-current=page]){background:#edf5ff;color:var(--nb-blue)}
+.neksoft-blog__page[aria-current=page]{border-color:var(--nb-blue);background:var(--nb-blue);color:#fff}
+.neksoft-blog__page:disabled{opacity:.48;cursor:not-allowed}
+@media(max-width:760px){.neksoft-hero::before{background:linear-gradient(90deg,#052343 0%,rgba(5,35,67,.98) 25%,rgba(5,35,67,.79) 60%,rgba(5,35,67,.45) 100%)}.neksoft-hero__image{left:22%;width:78%}.neksoft-hero__inner{padding:32px 20px}.neksoft-hero__title{max-width:530px;font-size:clamp(31px,5.2vw,40px)}.neksoft-hero__description{max-width:390px}}
+@media(max-width:620px){.neksoft-blog{padding:16px 12px}.neksoft-blog__grid{grid-template-columns:1fr;gap:13px}.neksoft-blog__content{padding-inline:7px}.neksoft-blog__title{font-size:17px}.neksoft-blog__pagination{gap:4px}.neksoft-blog__page{min-width:30px;min-height:34px;padding-inline:7px}}
+@media(max-width:420px){.neksoft-hero{min-height:230px}.neksoft-hero__image{inset:0;width:100%;object-position:center right}.neksoft-hero::before{background:rgba(5,35,67,.78)}}
+@media(prefers-reduced-motion:reduce){.neksoft-blog__card,.neksoft-blog__page{transition:none}.neksoft-blog__card:hover{transform:none}}
