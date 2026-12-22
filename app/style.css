@@ -130,7 +130,7 @@ img{max-width:100%;} [hidden]{display:none!important} nav a[aria-current=page]{c
 .neksoft-blog__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
 .neksoft-blog__card{min-width:0;padding:8px;display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--nb-border);border-radius:10px;background:var(--nb-surface);box-shadow:0 1px 3px rgba(18,47,76,.04);transition:border-color .18s,box-shadow .18s,transform .18s}
 .neksoft-blog__card:hover{border-color:#81b5dc;box-shadow:0 5px 18px rgba(18,65,116,.09);transform:translateY(-2px)}
-.neksoft-blog__image{display:block;width:100%;aspect-ratio:3.35/1;object-fit:cover;object-position:center;border-radius:6px;background:#e7eef3}
+.neksoft-blog__image{display:block;width:100%;aspect-ratio:2;object-fit:cover;object-position:center;border-radius:6px;background:#e7eef3}
 .neksoft-blog__content{min-width:0;flex:1;display:flex;flex-direction:column;padding:8px 11px 5px}
 .neksoft-blog__topic{align-self:flex-start;display:inline-block;padding:3px 7px;border-radius:4px;background:#d9eaff;color:#154a82;font-size:11px;font-weight:700;line-height:1.2}
 .neksoft-blog__title{margin:7px 0 4px;color:var(--nb-text);font-size:clamp(16px,1.9vw,18px);font-weight:750;line-height:1.22;letter-spacing:-.32px}
